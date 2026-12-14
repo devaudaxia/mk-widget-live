@@ -141,6 +141,16 @@
         many taprooms are a short walk from each other. Pace yourself, try a
         flight, and leave room for a fish fry on Friday.
       </p>
+      <p class="tag">Embed (Full image)</p>
+      <div
+        data-mk-embed="image"
+        data-mk-widget="visit-milwaukee-live-map-side-tab-4"
+        data-mk-start="/specialty-guides"
+      >
+        <a href="https://mapking.vercel.app/visit-milwaukee/specialty-guides"
+          >Open the map</a
+        >
+      </div>
 
       <h2 id="explore">Explore</h2>
       <p>
@@ -148,6 +158,16 @@
         art museum and the long paths along the water. Summer brings a festival
         almost every weekend.
       </p>
+      <p class="tag">Embed (Live map strip)</p>
+      <div
+        data-mk-embed="strip"
+        data-mk-widget="visit-milwaukee-live-map-side-tab-3"
+        data-mk-start="/home-map"
+      >
+        <a href="https://mapking.vercel.app/visit-milwaukee/home-map"
+          >Open the map</a
+        >
+      </div>
 
       <h2 id="areas">Neighborhoods</h2>
       <p>
@@ -155,6 +175,16 @@
         restaurants, a historic market, and quiet streets lined with cafés.
         Pick two and give each an afternoon.
       </p>
+      <p class="tag">Embed (Full image)</p>
+      <div
+        data-mk-embed="image"
+        data-mk-widget="visit-milwaukee-live-map-side-tab-2"
+        data-mk-start="/82190ca7-ac81-4035-9eb3-0db19310a500"
+      >
+        <a href="https://mapking.vercel.app/visit-milwaukee/82190ca7-ac81-4035-9eb3-0db19310a500"
+          >Open the map</a
+        >
+      </div>
     </main>
 
     <footer>
@@ -162,6 +192,12 @@
       any tourism organization.
     </footer>
 
-    <!-- The production MapKing widget scripts go here. -->
+    <!-- Once, before </body>: loads every widget of the experience (side
+         tab, floating, nav links and the embeds above). -->
+    <script
+      async
+      src="https://mapking.vercel.app/v1/widget.js"
+      data-experience="visit-milwaukee"
+    ></script>
   </body>
 </html>
