@@ -78,6 +78,20 @@
         color: var(--muted);
         font-size: 18px;
       }
+      .cta {
+        display: inline-block;
+        margin-top: 24px;
+        padding: 12px 22px;
+        border-radius: 999px;
+        background: var(--ink);
+        color: #fff;
+        font: 600 15px/1 system-ui, sans-serif;
+        text-decoration: none;
+      }
+      .cta:hover,
+      .cta:focus-visible {
+        opacity: 0.88;
+      }
       main {
         max-width: 760px;
         margin: 0 auto;
@@ -132,6 +146,14 @@
         each. Placeholder copy for testing the MapKing widgets in production on
         a site that is not MapKing's own domain.
       </p>
+      <!-- The site's own button: data-mk-open opens the widget at that view.
+           Without the script, the href still goes to the map page. -->
+      <a
+        class="cta"
+        href="https://mapking.vercel.app/visit-milwaukee/home-map"
+        data-mk-open="/home-map"
+        >View the map</a
+      >
     </section>
 
     <main>
