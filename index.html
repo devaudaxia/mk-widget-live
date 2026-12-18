@@ -112,9 +112,6 @@
         text-transform: none;
         letter-spacing: 0;
       }
-      [data-mk-embed] {
-        margin: 0 0 8px;
-      }
       footer {
         padding: 32px 20px;
         border-top: 1px solid var(--line);
@@ -146,12 +143,14 @@
         each. Placeholder copy for testing the MapKing widgets in production on
         a site that is not MapKing's own domain.
       </p>
-      <!-- The site's own button: data-mk-open opens the widget at that view.
-           Without the script, the href still goes to the map page. -->
+      <!-- Studio nav link (visit-milwaukee-2): its start page, size, colours
+           and font come from Studio. Without the script, the href still goes
+           to the map. -->
       <a
         class="cta"
-        href="https://mapking.vercel.app/visit-milwaukee/home-map"
-        data-mk-open="/home-map"
+        href="https://mapking.vercel.app/visit-milwaukee-2"
+        data-mk-open
+        data-mk-widget="visit-milwaukee-2-live-map-side-tab-3"
         >View the map</a
       >
     </section>
@@ -163,16 +162,6 @@
         many taprooms are a short walk from each other. Pace yourself, try a
         flight, and leave room for a fish fry on Friday.
       </p>
-      <p class="tag">Embed (Full image)</p>
-      <div
-        data-mk-embed="image"
-        data-mk-widget="visit-milwaukee-live-map-side-tab-4"
-        data-mk-start="/specialty-guides"
-      >
-        <a href="https://mapking.vercel.app/visit-milwaukee/specialty-guides"
-          >Open the map</a
-        >
-      </div>
 
       <h2 id="explore">Explore</h2>
       <p>
@@ -180,16 +169,6 @@
         art museum and the long paths along the water. Summer brings a festival
         almost every weekend.
       </p>
-      <p class="tag">Embed (Live map strip)</p>
-      <div
-        data-mk-embed="strip"
-        data-mk-widget="visit-milwaukee-live-map-side-tab-3"
-        data-mk-start="/home-map"
-      >
-        <a href="https://mapking.vercel.app/visit-milwaukee/home-map"
-          >Open the map</a
-        >
-      </div>
 
       <h2 id="areas">Neighborhoods</h2>
       <p>
@@ -197,16 +176,6 @@
         restaurants, a historic market, and quiet streets lined with cafés.
         Pick two and give each an afternoon.
       </p>
-      <p class="tag">Embed (Full image)</p>
-      <div
-        data-mk-embed="image"
-        data-mk-widget="visit-milwaukee-live-map-side-tab-2"
-        data-mk-start="/82190ca7-ac81-4035-9eb3-0db19310a500"
-      >
-        <a href="https://mapking.vercel.app/visit-milwaukee/82190ca7-ac81-4035-9eb3-0db19310a500"
-          >Open the map</a
-        >
-      </div>
     </main>
 
     <footer>
@@ -214,12 +183,12 @@
       any tourism organization.
     </footer>
 
-    <!-- Once, before </body>: loads every widget of the experience (side
-         tab, floating, nav links and the embeds above). -->
+    <!-- Once, before </body>: loads the experience's side tab and the
+         nav link pill above. -->
     <script
       async
       src="https://mapking.vercel.app/v1/widget.js"
-      data-experience="visit-milwaukee"
+      data-experience="visit-milwaukee-2"
     ></script>
   </body>
 </html>
